@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav.navBar{
+    background-color: darkcyan;
+    color: white;
+}
+
+.heroSetion{
+    height: 500px;
+    width: 100%;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+    margin-top: 80px;
+    background: darkcyan;
+}
+.thirdPortion{
+    height: 400px;
+    width: 90%;
+    background: rgb(4, 80, 80);
+    border-radius: 10px;
+    margin: 0 auto;
+}

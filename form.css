@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.signUp{
+    height: 500px;
+    width: 800px;
+    background: darkcyan;
+    border-radius: 3px;
+    margin: 50px auto;
+}
+.signUpImage{
+    height: 500px;
+    width: 400px;
+    background-image: url(./accets/images.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.userName{
+    height: 35px;
+    border: 2px solid;
+    width: 300px;
+}
